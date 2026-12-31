@@ -25,6 +25,14 @@ Live. Payments are not connected and premium enforcement is off. Certification e
 as such, pending vetted items and legal review. Some newer areas are covered by automated tests and not yet by a
 signed-in walk of the live site.
 
+## Built on open source
+The in-browser engines are existing open-source projects that the platform integrates: v86 and Debian (Linux), clang,
+the Go toolchain, TeaVM/javac, Roslyn and Pyodide (languages), SQLite, Icarus Verilog, NVC, ngspice, Yosys, OpenSCAD and
+OpenCascade (tools), three.js (3D), WebLLM and whisper.cpp (models), with Kenney's CC0 game assets. The quantitative
+finance section adapts MIT-licensed code and problems from
+[zetamac](https://github.com/christopherojo/zetamac), [market-math](https://github.com/dayaveer1/market-math) and
+[quant-question-bank](https://github.com/ctt062/quant-question-bank).
+
 ## The one rule
 No server ever runs a person's code. Compilers, the Linux machine, simulators, speech recognition and AI models run
 on their own hardware through WebAssembly and WebGPU / WebGL 2.
