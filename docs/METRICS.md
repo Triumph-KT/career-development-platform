@@ -13,8 +13,13 @@
 | Problem files | about 17,900 (partly generator-written) |
 | Reference solutions | 3,659 per language in SilikLang, C, C++, C#, Go and Java, beside Python |
 | Business domains | 28, about 6,700 problems |
+| Case problem files | about 11,000 |
+| Certificate courses | 4 (Python, Go, C++, Rust), 12 sections each |
+| Exam courses | 2 (actuarial P and FM), 26 modules |
+| Job feed sources | 11,879 company boards and feeds across a dozen applicant-tracking systems |
+| Careers covered with readiness scores | 32 technology, 28 business |
 
-## Job search (live, 470,830 open cards, 2026-12-27)
+## Job search (live, 470,830 open cards of about 565,000 tracked openings, 2026-12-27)
 | Search | Before | After, cold | After, cached |
 |---|---|---|---|
 | All jobs, best match | error at 10.1 s | 9.1 s | 2.8 s |

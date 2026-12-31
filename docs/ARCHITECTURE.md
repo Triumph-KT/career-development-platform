@@ -25,6 +25,12 @@ flowchart LR
 | Grading | The browser sends `CHECK name: pass/fail` lines; mastery, assisted and review policy live on the server |
 | Saved sessions | Machine state gzipped into IndexedDB in 2 MiB parts, two alternating slots, record written last |
 | Job feed | Public ATS APIs and feeds, per-source adaptive schedule, conditional requests and content hashes, one request per host at a time, stream decoding with size caps |
+| Jobs and opportunities | One crawler and one card format for openings and for scholarships, grants and fellowships |
+| Courses and exam prep | Content as data (YAML), one enrolment and progress model; code courses check in the browser, exam courses are multiple choice |
+| Tests, badges and certifications | Server-held rules and timers; certifications add proctor review and recorded sittings |
+| Interview practice | Speech to text in the browser; the server stores transcripts and scores only |
+| Profile | Assembled live from tests, certifications and practice; off until published |
+| Institutions and plans | Organisations, cohorts, codes, single sign-on and billing periods as data |
 | Search | PostgreSQL full text; facet counts cached with stale-while-revalidate and request coalescing |
 | Credentials | W3C Verifiable Credential (Open Badges 3.0 shape) as an Ed25519 JWT, public verification, key rotation via JWKS |
 | Delivery | gzip for text and WebAssembly, immutable content-named assets, lazy runtime downloads |

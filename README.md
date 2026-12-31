@@ -1,26 +1,36 @@
-# outjobbed
+# Provenpath
 
-Career preparation that runs in the learner's browser: find real openings, measure readiness, practise the missing
-skills in real tools, and track how you solve problems.
+A career platform for people looking for work in any field. It takes a person from choosing a career, through
+preparing and proving what they can do, to applying for jobs and finding funded opportunities.
 
 **Live:** https://outjobbed.siliktech.com · **Demo video:** coming soon
 
 The source code is private. This repository documents the design, decisions, problems and measurements.
 
-## What it does
-- Jobs: openings read from employers' own job boards, ranked by match score (470,830 open cards on 2026-12-27).
-- Practice: programming in nine languages, SQL, data science, ML, digital logic, CAD, game development, networking,
-  28 business domains, and a real Linux system, all executed client side.
-- Skill tests, proctored certifications with signed verifiable credentials, public verified profile.
-- An in-browser AI tutor (WebGPU or WebGL 2) and a browser model trainer.
+## The journey
+| Stage | What a person gets |
+|---|---|
+| **Choose** | A short setup around up to three careers; 32 technology and 28 business careers, each with interview-ready and job-ready scores |
+| **Learn** | Certificate courses in Python, Go, C++ and Rust; actuarial Exam P and Exam FM preparation with timed and untimed practice |
+| **Practise** | Programming in nine languages, SQL, data science, ML, hardware and digital logic, networking, game development, quantitative finance, a real Linux system, and interview-style case problems across business and technology domains |
+| **Prove** | Timed skill tests, career badges, proctored certifications with signed verifiable credentials, a public profile that marks each claim verified or stated, and a calibration test with a career roadmap and PDF report |
+| **Interview** | All five hiring rounds, with spoken answers transcribed in the browser and scored against rubrics |
+| **Get coached** | An AI career coach and a tutor whose models run on the person's own device |
+| **Apply** | Openings from employers' own job boards in every field, match scores, skill gaps, application tracking, hiring trends and a weekly email report |
+| **Go further** | Scholarships, funded masters, fellowships, grants, competitions and more, tracked like jobs |
+| **Institutions** | Accounts for universities, schools, coaches and recruiters: verified work email, cohorts, vouchers and student progress |
+
+## Status
+Live. Payments are not connected and premium enforcement is off. Certification exam content is mock content, labelled
+as such, pending vetted items and legal review. Some newer areas are covered by automated tests and not yet by a
+signed-in walk of the live site.
 
 ## The one rule
-No server ever runs a learner's code. Compilers, the Linux machine, simulators and models run as WebAssembly and
-GPU shaders on the learner's own hardware. The server serves content, keeps accounts and grades reports.
+No server ever runs a person's code. Compilers, the Linux machine, simulators, speech recognition and AI models run
+on their own hardware through WebAssembly and WebGPU / WebGL 2.
 
 ## Stack
-Go · PostgreSQL · Next.js / TypeScript · WebAssembly · WebGPU / WebGL 2 · v86 · Pyodide · clang, Go, Java, C# compilers
-in the browser · OpenID Connect
+Go · PostgreSQL · S3-compatible object storage · Next.js / TypeScript · WebAssembly · WebGPU / WebGL 2 · OpenID Connect
 
 ## Documents
 [Architecture](docs/ARCHITECTURE.md) · [Decisions](docs/DECISIONS.md) · [Challenges](docs/CHALLENGES.md) ·
